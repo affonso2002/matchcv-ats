@@ -1,0 +1,4 @@
+Aplicação web para comparar currículos e vagas, identificar palavras-chave e gerar uma versão de currículo organizada para leitura ATS.
+
+Nome do repositório: matchcv-ats
+Nome da aplicação: MatchCV ATS
